@@ -1,0 +1,32 @@
+{
+    "S01": {
+        "roll_no": "S01",
+        "name": "Aarav",
+        "attendance": {
+            "2026-11-24": "Present",
+            "2026-11-25": "Absent",
+            "2026-11-26": "Present",
+            "2026-11-27": "Present"
+        }
+    },
+    "S02": {
+        "roll_no": "S02",
+        "name": "Diya",
+        "attendance": {
+            "2026-11-24": "Present",
+            "2026-11-25": "Absent",
+            "2026-11-26": "Absent",
+            "2026-11-27": "Present"
+        }
+    },
+    "S03": {
+        "roll_no": "S03",
+        "name": "Kabir",
+        "attendance": {
+            "2026-11-24": "Present",
+            "2026-11-25": "Present",
+            "2026-11-26": "Present",
+            "2026-11-27": "Present"
+        }
+    }
+}
