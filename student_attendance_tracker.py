@@ -5,7 +5,7 @@ from datetime import date, datetime
 DATA_FILE = "attendance_data.json"
 LOW_ATTENDANCE_LIMIT = 75.0
 
-
+#creating class
 class Student:
     """Stores one student's identity and attendance history."""
 
